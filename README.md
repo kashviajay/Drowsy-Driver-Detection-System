@@ -1,46 +1,53 @@
-Drowsy Driver Detection
+# 🚗 Drowsy Driver Detection System
 
-This project detects if a driver is feeling drowsy by monitoring their eyes in real-time using a webcam. If the eyes stay closed for too long, an alarm sound is played to alert the driver.
+## 📌 Project Overview
+The Drowsy Driver Detection System is an AI-powered real-time driver monitoring application developed to identify signs of driver fatigue and drowsiness using computer vision and deep learning.
 
+The system continuously monitors the driver's eye movement, facial expressions, and blinking pattern through a live webcam feed. If drowsiness is detected, an alert alarm is triggered immediately to avoid accidents.
 
-🔧 What it uses
+---
 
-Python
+## 🚀 Features
+- Real-time webcam based driver monitoring
+- Eye closure and blinking detection
+- Facial landmark analysis
+- Automatic alarm alert generation
+- Accident prevention support using AI
 
-OpenCV → for video processing
+---
 
-Dlib → for detecting face & eyes
+## 🛠️ Technologies Used
+- Python
+- OpenCV
+- CNN
+- TensorFlow / Keras
+- Dlib
+- NumPy
 
-NumPy → for calculations
+---
 
-Pygame → for the alarm sound
+## 📂 Project Modules
+- Face detection module
+- Eye state monitoring
+- Drowsiness score calculation
+- Alarm alert system
+- Real-time prediction engine
 
+---
 
-▶️ How to run
+## 🎯 Objective
+To build a smart road safety application capable of identifying driver fatigue in real time and warning the user before a potential accident occurs.
 
-Clone this repo
+---
 
-Install the required libraries:
+## 📈 Future Scope
+- IoT vehicle integration
+- Mobile app connectivity
+- Night vision support
+- Cloud based monitoring dashboard
 
-pip install -r requirements.txt
+---
 
-
-Run the program:
-
-python drowsy_driver_detection.py
-
-
-Press Q to quit.
-
-
-🎯 Future ideas
-
-Add yawn detection
-
-Use head pose tracking
-
-Make it work on mobile/embedded devices
-
-📜 License
-
-Free to use under the MIT License.
+## 👩‍💻 Developed By
+**Kashvi K A**  
+Artificial Intelligence and Machine Learning Engineer
